@@ -1,0 +1,8 @@
+Emulate Docker CLI using podman. Create /etc/containers/nodocker to quiet msg.
+Record 5: DIVISION_BY_ZERO
+Processed 5 records: 4 succeeded, 1 failed.
+2c2
+< 1,OK,999.0,
+---
+> 1,OK,19.0,
+Exit status: 1
