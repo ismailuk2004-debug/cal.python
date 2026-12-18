@@ -1,0 +1,12 @@
+.git
+.github
+.venv
+venv
+__pycache__
+**/__pycache__
+.pytest_cache
+*.pyc
+evidence/
+results.csv
+mixed-results.csv
+docker-output/
